@@ -1,0 +1,17 @@
+{
+	"compilerOptions": {
+		"target": "ES2021",
+		"module": "ESNext",
+		"moduleResolution": "Node",
+		"allowSyntheticDefaultImports": true,
+		"baseUrl": "./",
+		"paths": {
+			"@components/*": ["src/components/*"],
+			"@utils/*": ["src/utils/*"]
+		},
+		"checkJs": true, // Enable type-checking in JS files
+		"jsx": "react-jsx" // For React (set to "preserve" if using Next.js older than 13.4)
+	},
+	"include": ["src"],
+	"exclude": ["node_modules", "dist"]
+}
